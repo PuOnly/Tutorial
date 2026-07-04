@@ -10,7 +10,7 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import org.po.tutorial.Tutorial;
-import org.po.tutorial.block.machine.IndustrialProcessingUnitBlock
+import org.po.tutorial.block.machine.IndustrialProcessingUnitBlock;
 
 import java.util.function.Supplier;
 
