@@ -1,5 +1,6 @@
 {
   "item.tutorial.raw_material": "粗材料",
   "block.tutorial.raw_material_block": "粗材料块",
-  "tab.tutorial": "教学"
+  "tab.tutorial": "教学",
+  "block.tutorial.industrial_processing_unit": "工业处理单元"
 }

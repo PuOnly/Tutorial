@@ -10,6 +10,7 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import org.po.tutorial.Tutorial;
+import org.po.tutorial.block.machine.IndustrialProcessingUnitBlock
 
 import java.util.function.Supplier;
 
@@ -52,6 +53,11 @@ public class ModBlocks {
                 () -> new BlockItem(block.get(), new Item.Properties())
         );
     }
+    // 将本类中的注册器挂载到 Mod 事件总线。
+    // 只有调用此方法后，方块才会在加载阶段被真正注册到游戏中。
+    public static void register(IEventBus eventBus) {
+        BLOCKS.register(eventBus);
+    }
 
     // 注册一个示例方块：raw_material_block。
     // "raw_material_block" 为方块的注册名，
@@ -64,10 +70,6 @@ public class ModBlocks {
                     // 作为当前阶段的简单示例方块使用。
                     () -> new Block(BlockBehaviour.Properties.copy(Blocks.IRON_BLOCK)));
 
-    // 将本类中的注册器挂载到 Mod 事件总线。
-    // 只有调用此方法后，方块才会在加载阶段被真正注册到游戏中。
-    public static void register(IEventBus eventBus) {
-        BLOCKS.register(eventBus);
-    }
-
+    public static final RegistryObject<Block> INDUSTRIAL_PROCESSING_UNIT =
+            registerBlock("industrial_processing_unit", IndustrialProcessingUnitBlock::new);
 }

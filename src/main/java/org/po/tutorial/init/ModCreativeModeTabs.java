@@ -33,6 +33,7 @@ public class ModCreativeModeTabs {
                             .displayItems((itemDisplayParameters, output) -> {
                                 output.accept(ModItems.RAW_MATERIAL.get());    // 粗材料
                                 output.accept(ModBlocks.RAW_MATERIAL_BLOCK.get());    // 粗材料块
+                                output.accept(ModBlocks.INDUSTRIAL_PROCESSING_UNIT.get()); // 工业处理单元
 
                             })
 
